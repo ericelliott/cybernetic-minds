@@ -162,6 +162,8 @@ d_{\mathrm{eff}}=\operatorname{rank}\begin{pmatrix}J_f\\J_g\end{pmatrix}
 \]
 The first rank counts distinguishable directions in shared meaning and behavior together; subtracting the rank of the shared semantic readout leaves the behavioral directions available without changing shared meaning. This counts first-order behavioral directions in the semantic level set (H1, R6). It makes the compatibility of convergence and differentiation explicit. It does not prove that both dimensions increase during learning. Discrete policies, finite perturbations and stable task performance complement the local rank measurement.
 
+\OriginalFigure{09a}{Effective perspective dimension within the semantic level set}
+
 \textbf{Functional convergence and cognitive differentiation should develop together (P2).} On preregistered expanding task families, independently trained models should exhibit both decreasing or maintained-low grounded functional discrepancy and increasing stable, task-relevant perspective repertoire. Existing studies establish the ingredients and examples of coexistence. They do not establish the joint learning trajectory at fixed resources, independently grounded coverage and comparable accuracy. That joint trajectory, not another demonstration of representational similarity or persona steering, is the target of E1.
 
 \section{3. Why Principle I works: diffuse learning and distributed functional amplification}
@@ -261,7 +263,7 @@ L_A-L_{AB}=I(Y;B\mid A)+e_A-e_{AB}.
 \]
 The conditional information term is the ideal gain from complementary knowledge. The difference in integration errors determines how much is realized or lost. This is the mathematical reason that a collective with more knowledge can still reason worse: the available capabilities and the mechanism that integrates them are distinct. The second principle optimizes that mechanism. Acquisition and computation costs must be subtracted to obtain net value (T2). The identity describes why additional available evidence can fail to improve a decision. It is not a fitted causal model; testing a predictive mechanism requires independently estimated terms or interventions.
 
-\OriginalFigure{09}{Potential and realized information, perspective rank and macro dynamics}
+\OriginalFigure{09}{Potential and realized information}
 
 \textbf{Synergistic information can make greedy attention ineffective (T4).} Suppose \(Y=X_1\oplus X_2\), with two independent fair bits, and a third signal is a very noisy direct observation of \(Y\). Each bit alone has zero predictive value while the noisy signal has small positive value. A greedy selector with budget two chooses the noisy signal first and cannot gain the full parity information with its remaining choice. The optimal pair is the two individually uninformative bits. The ratio of greedy to optimal information gain tends to zero as the decoy becomes uninformative. This classical construction establishes the need to consider bundles when information is synergistic; it does not establish that lookahead wins on ordinary tasks.
 
@@ -286,6 +288,8 @@ Reciprocal access becomes a cognitive loop when a collective's results alter its
 \OriginalFigure{17}{Cybernetic composition, improvement and macro-level dynamics}
 
 Let \(x\) denote the joint microscopic state of the minds and their environment. The joint transition kernel \(K\) describes the composition of local observation, policy and environmental feedback processes (T6). An abstraction \(q\) maps \(x\) to a collective state \(q(x)\), such as the current shared problem and allocation of attention. A macro-transition \(T_u\) predicts how that collective state changes under a specified intervention \(u\). The abstraction has intervention-compatible closure when these predictions agree, within the specified tolerance, with the abstracted results of the underlying dynamics. R8 bounds errors for specified intervention sequences; an empirical estimate of average closure error on a held-out intervention distribution is distinct from that theorem's uniform bound. Measure both predictive accuracy and the effect of manipulating the communication pathways. Compare against replay, common-input and disconnected controls.
+
+\OriginalFigure{09b}{Intervention-compatible closure across scales}
 
 \textbf{Overlapping workspaces predict simultaneous local and collective access.} Test whether a local subsystem and an encompassing collective simultaneously retain differentiated, causally effective workspace-like access and relatively autonomous functional dynamics. Under controlled coupling changes, the collective may lose and regain access while local access persists. The hypothesis permits overlapping and nested loci of conscious organization; IIT 4.0's exclusion postulate assigns consciousness to maximally irreducible complexes rather than overlapping candidates. The operational contrast is the presence of differentiated functional access at overlapping scales. Comparative experiments should evaluate each theory's own specified criterion. See \href{https://transformer-circuits.pub/2026/workspace/index.html}{Gurnee et al. (2026)}, \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC11257694/}{Luppi et al. (2024)}, \href{https://doi.org/10.1371/journal.pcbi.1011465}{IIT 4.0}, and \href{https://doi.org/10.1016/j.tics.2025.10.011}{Butlin et al.}.
 
@@ -360,6 +364,8 @@ The original result and prediction identifiers are retained below for stable cro
 
 \subsection{S1.F. Function-first semantics and causal Jacobian spaces}
 
+The function-first framework measures shared meaning through the functions that different representations implement. The following panels connect functional equivalence to causal transfer and recovery.
+
 \OriginalFigure{03}{F1–F8 · Learned functions, causal J-space and holographic functional recovery}
 
 \textbf{F1. Learned functions are the object of convergence.} Define a family of grounded semantic transformations indexed by q, a context, task or intervention. F\textsubscript{i}(q)\allowbreak{}:\allowbreak{}X\textsubscript{q}→\allowbreak{}Y\textsubscript{q} is the learned function of intelligence i, represented as a stochastic kernel when outputs are probabilistic; deterministic functions are special cases. X\textsubscript{q} and Y\textsubscript{q} are independently anchored input and outcome types, not the internal latent coordinates. F*(q) is a ground-truth or independently validated reference when available. Facts constrain these mappings; memorization is possible, but matching stored facts does not establish generalization. Semantic convergence means agreement of learned transformations across novel inputs, contexts, compositions and interventions. It does not mean identical sampled outputs. Joint distributions are introduced only when measuring information shared by realized signals or the effect of their interaction.
@@ -383,6 +389,8 @@ The original result and prediction identifiers are retained below for stable cro
 \textbf{Primary sources.} Elliott (2024)\allowbreak{}, \href{https://medium.com/effortless-programming/the-missing-introduction-to-calculus-for-ai-3d5e8df6efa3}{The Missing Introduction to Calculus for AI}; Gurnee et al. (2026)\allowbreak{}, \href{https://transformer-circuits.pub/2026/workspace/index.html}{Verbalizable Representations Form a Global Workspace in Language Models}; Murphy \& Brostow (2026 preprint)\allowbreak{}, \href{https://arxiv.org/html/2611.33304v1}{J-space convergence}, especially sections 3–6 and appendices N and Q; Fritz et al. (2023)\allowbreak{}, \href{https://arxiv.org/abs/2010.07416}{categorical statistical experiments}. F2 and F5 are direct mathematical consequences of standard contraction and calculus; our application to functional semantic transfer and distributed reconstruction is the proposed synthesis.
 
 \subsection{S1.M. Markov categories: decision-theoretic access to learned semantics}
+
+A Markov category models uncertain observations, learned functions and their composition as probabilistic channels. The diagram relates these channels to information access and decision value.
 
 \OriginalFigure{04}{S1.M · Markov categories and information transfer}
 
@@ -426,6 +434,8 @@ References: \href{https://arxiv.org/abs/2010.07416}{Fritz et al., Representable 
 
 \subsection{S1.R. Redundant, unique and synergistic information across scales}
 
+Redundancy preserves recoverable knowledge, uniqueness supplies differentiated information, and synergy enables inferences that require multiple sources. The panels summarize the corresponding information measures.
+
 \OriginalFigure{07}{S1.R · Information decomposition, selective recovery and emergent dynamics}
 
 \textbf{Redundancy, uniqueness and synergy.} Distinguish robust recoverable semantics from unique perspective information and irreducibly joint inference. Holographic cognitive architecture need not replicate the whole in every part; it can preserve a common semantic substrate under partial erasure while producing further information only in collective interactions. Whether cognitive systems exhibit the predicted recovery and synergy structure is the empirical question. Luppi et al. (2022, 2024) motivate this architecture empirically: human association cortices show prominent synergistic interactions, and some such interactions break down with loss of consciousness.
@@ -464,6 +474,8 @@ References: \href{https://arxiv.org/abs/2010.07416}{Fritz et al., Representable 
 
 \subsection{S1.Z. Compression as a scalable empirical test}
 
+Standardized behavior traces can be compressed to screen for common learned structure. The figure distinguishes practical compression measurements from information-theoretic quantities.
+
 \OriginalFigure{10}{S1.Z · Compression metrics}
 
 Use gzip/DEFLATE as a cheap, architecture-independent measurement baseline for grounded semantic behavior; do not equate its byte savings with Shannon mutual information or semantic understanding. A fixed compressor is a restricted coding model, sensitive to serialization, shared vocabulary, ordering and local redundancy. Distinguish the algorithmic-information motivation (Kolmogorov complexity is uncomputable) from actual finite-sample code lengths.
@@ -479,6 +491,8 @@ Scale: cache single-stream codelengths; all-pairs NCD is quadratic in the number
 References: Cilibrasi and Vitányi (2005)\allowbreak{}, \href{https://arxiv.org/abs/cs/0312044}{Clustering by Compression}; Cebrián, Alfonseca and Ortega (2005)\allowbreak{}, \href{https://archive.intlpress.com/site/pub/files/_fulltext/journals/cis/2005/0005/0004/CIS-2005-0005-0004-a001.pdf}{Common Pitfalls Using the Normalized Compression Distance}; Jiang et al. (2023)\allowbreak{}, \href{https://aclanthology.org/2023.findings-acl.426/}{Low-Resource Text Classification with Compressors}; Delétang et al. (2024)\allowbreak{}, \href{https://arxiv.org/abs/2309.10668}{Language Modeling Is Compression}; \href{https://www.rfc-editor.org/rfc/rfc1951.html}{RFC 1951}.
 
 \subsection{S1.C. Complementary categorical semantics and local-to-global structure}
+
+The categorical framework separates semantic structure, its realizations, translations and compatible local assignments. The diagrams illustrate these relationships.
 
 \OriginalFigure{11}{S1.C · Categorical semantics and local-to-global structure}
 
@@ -505,6 +519,8 @@ References: Cilibrasi and Vitányi (2005)\allowbreak{}, \href{https://arxiv.org/
 \textbf{Empirical validity.} Functoriality, faithfulness on tested relations, naturality and gluing require validation on held-out relations with independently grounded, capacity-limited translators. Evaluate context-dependent, overlapping categories and culturally diverse grounding. Compatibility of local information is distinct from causal integration (Section 5)\allowbreak{}. Exact equivalence is a limiting ideal, not a requirement for useful approximate correspondence.
 
 \subsection{S1.1 Operational semantics}
+
+Grounded probes give semantic convergence an operational meaning independent of latent coordinates. The following panels connect such measurements to statistical information bounds.
 
 \OriginalFigure{12}{S1.1–S1.3 · Statistical convergence and information bounds}
 
@@ -533,6 +549,8 @@ Equation (3)\allowbreak{}: I(Sᵢ;\allowbreak{}Sⱼ) ≥ max(0, H(Z) − bᵢ �
 Evidence: Huh et al. (2024) \href{https://proceedings.mlr.press/v235/huh24a.html}{Platonic Representation Hypothesis}; Gröger et al. (2026) \href{https://proceedings.mlr.press/v306/groger26a.html}{Aristotelian Representation Hypothesis} reports calibrated local-neighborhood agreement but not global spectral convergence or local-distance agreement; Yao et al. (2024) \href{https://proceedings.iclr.cc/paper_files/paper/2024/hash/956e5427549a82a7472e02adc88360e9-Abstract-Conference.html}{Multi-View Causal Representation Learning} proves identifiability under specified assumptions; Kornblith et al. (2019) \href{https://proceedings.mlr.press/v97/kornblith19a.html}{CKA}; \href{https://doi.org/10.1073/pnas.2512514122}{PNAS human-like conceptual representations, 2025}; \href{https://www.nature.com/articles/nrn.2016.150}{Controlled semantic cognition, Lambon Ralph et al. 2017}; \href{https://doi.org/10.1037/rev0000094}{Hoffman, McClelland and Lambon Ralph 2018}.
 
 \section{S2. One semantic substrate, many perspectives}
+
+Different policies can act on the same grounded semantics. The figure illustrates the space of stable, task-relevant perspectives.
 
 \OriginalFigure{13}{S2 · Perspectival diversity}
 
@@ -567,6 +585,8 @@ To optimize for aligned behaviors, we should train AI agents and design social n
 S3 supplies the dynamics connecting shared functions, differentiated perspectives and holographic recovery to collective agency. R7 distinguishes potential information from realized decision improvement; R8 supplies intervention-compatible macro dynamics. These support the proposed attention objectives, evaluated under the independent welfare, autonomy and safety constraints of S6.T.
 
 \subsection{S3.A. Categorical attention: selecting and composing information-bearing functions}
+
+An attention policy recruits accessible functions according to their anticipated contribution to a task. The panels connect this selective access to expected decision value.
 
 \OriginalFigure{15}{T1–T2 · Categorical attention and realized decision value}
 
