@@ -232,11 +232,20 @@ In 8,330 discussions, unanimity increases from 16.43\% to 83.90\%, while recover
 
 \OriginalFigure{14}{S3–S4 · Collective attention and causal integration}
 
-Let aᵢ,\allowbreak{}k(t) be agent i's probability or normalized allocation of attention to topic k at time t. Global attention A\textsubscript{k}(t)\allowbreak{}=\allowbreak{}Σ\textsubscript{i} wᵢ(t)\allowbreak{}aᵢ,\allowbreak{}k(t)\allowbreak{}, with nonnegative weights summing to one. Measure across representative samples, not solely engagement volume. Estimate H(A) and participation diversity to distinguish broad collective attention from elite amplification or bots.
+\textbf{Collective attention arises from the interaction of local attention policies.} Let \(a_{ik}(t)\) be mind \(i\)'s normalized allocation of attention to topic \(k\) at time \(t\), with \(\sum_k a_{ik}(t)=1\). Let \(w_i(t)\) be nonnegative sampling weights summing to one. The collective allocation is
+\[
+ A_k(t)=\sum_i w_i(t)a_{ik}(t).
+\]
+The vector \(A(t)\) describes the distribution of attention across topics. Representative sampling, entropy \(H(A(t))\), and participation diversity distinguish broad collective attention from concentrated amplification.
 
-Cybernetic dynamics: aᵢ(t+\allowbreak{}1)\allowbreak{}=\allowbreak{}Fᵢ(aᵢ(t)\allowbreak{}, Oᵢ(t)\allowbreak{}, Σ\textsubscript{j} Wᵢⱼ(t) Mⱼ(t)\allowbreak{}, A(t)\allowbreak{}, uᵢ(t)\allowbreak{})\allowbreak{}, where O is local observation, M communicated messages, W network influence and u exogenous signals. Global attention emerges from local processes and feeds back via media and institutions; no central agent is required. Meme propagation and attention competition are observable.
+The evolving distribution influences subsequent local attention:
+\[
+a_i(t+1)=G_i\left(a_i(t),O_i(t),
+\sum_j W_{ij}(t)M_j(t),A(t),u_i(t)\right).
+\]
+Here \(a_i(t)\) is the local allocation vector; \(O_i(t)\) is local observation; \(M_j(t)\) is the communicated contribution of mind \(j\), represented in a common message space for this aggregation model; \(W_{ij}(t)\) weights its influence; \(u_i(t)\) denotes external inputs; and \(G_i\) is an attention-update function mapping these inputs to a new normalized allocation. The collective distribution emerges from local processes and feeds back through communication, media and institutions. This gives an operational model of meme propagation and the evolving zeitgeist.
 
-\textbf{Attention as access to composable functions (T1).} The categorical access structure from Section 3 identifies the repertoire from which a workspace can draw. Let \(h_t\) be its accessible history, including the current problem and remaining resources, and \(C_t\) the feasible next acquisitions or function calls. An attention policy \(\alpha_t:h_t\mapsto C_t\) selects an admissible call or stops; a stochastic policy selects a distribution over these choices. Execution adds the acquired information or function result to the history. Subsequent choices depend on the updated history, so the composition is assembled and revised dynamically rather than fixed independently of the problem.
+\textbf{Attention as access to composable functions (T1).} The categorical access structure from Section 3 identifies the repertoire from which a workspace can draw. Let \(\mathcal H_t\) be the space of accessible histories at step \(t\), with \(h_t\in\mathcal H_t\) recording the current problem, prior results and remaining resources. Let \(\mathcal C\) be the repertoire of possible acquisitions, translations and typed function calls, with \(C(h_t)\subseteq\mathcal C\) the feasible choices at history \(h_t\). An attention policy \(\alpha_t:\mathcal H_t\to\mathcal C\cup\{\mathrm{stop}\}\) selects a member of \(C(h_t)\) or stops. A stochastic policy instead maps histories to probability distributions supported on those admissible choices and the stop action. Execution adds the acquired information or function result to the history. Subsequent choices depend on the updated history, so the composition is assembled and revised dynamically rather than fixed independently of the problem.
 
 For example, a problem about structural failure can recruit a materials expert's thermal model, an engineer's stress model and a simulation tool. A surprising intermediate result can prompt the acquisition of another function or a different composition. This is the same abstract operation of selective functional access across transformer attention, human communication and AI agent tool use, with different implementations and constraints.
 
