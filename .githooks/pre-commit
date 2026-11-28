@@ -1,0 +1,28 @@
+#!/bin/sh
+# Build the PDF from exactly the staged manuscript and build inputs.
+set -eu
+root=$(git rev-parse --show-toplevel)
+cd "$root"
+pdf=on-cybernetic-minds.pdf
+
+if git diff --cached --quiet -- manuscript.tex figures scripts Makefile requirements.txt .githooks "$pdf" &&
+   git cat-file -e ":$pdf" 2>/dev/null; then
+    exit 0
+fi
+
+# Refuse to overwrite a locally modified or untracked PDF.
+if ! git diff --quiet -- "$pdf" ||
+   { [ -e "$pdf" ] && ! git ls-files --error-unmatch "$pdf" >/dev/null 2>&1; }; then
+    echo "Stage or move the existing PDF before committing." >&2
+    exit 1
+fi
+
+snapshot=$(mktemp -d)
+trap 'rm -rf "$snapshot"' EXIT
+trap 'exit 1' HUP INT TERM
+git checkout-index --all --prefix="$snapshot/"
+echo "Building the PDF from staged source files..."
+make -C "$snapshot" publish
+cp "$snapshot/$pdf" "$pdf"
+git add -- "$pdf"
+echo "Validated PDF staged with the manuscript."
