@@ -51,7 +51,3 @@ The build renders the original figure panels to vector PDF and compiles the LaTe
 Optionally run `make install-hooks` once per clone to build PDFs locally. Stage your source edits and commit normally. The hook builds from the staged snapshot, validates the result and stages the PDF automatically. It refuses to commit if the build fails and does not run for unrelated changes once a PDF exists. The hook requires the build dependencies above (activate the virtual environment before committing).
 
 GitHub web and API edits bypass local hooks, so the workflow publishes the PDF after manuscript changes. README, figure-only and other unrelated commits do not trigger automatic PDF builds. If figures change independently, update the manuscript as appropriate or publish the PDF locally. Do not edit the generated PDF manually. To edit an equation or passage, edit `manuscript.tex`; to edit a figure, edit its HTML/SVG source.
-
-## Provenance
-
-Initial migration from research manuscript v0.29 (27 November 2026, live page revision 54), with the author-approved new title. Version and migration data are kept in Git and `audit/migration-v0.29.json`, not in the paper text. The manuscript's embedded reference links are retained as hyperlinks. The original figures are retained byte-for-byte. The initial migration does not assert that the manuscript's scientific claims or references have been independently validated.
