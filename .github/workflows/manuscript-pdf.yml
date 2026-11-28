@@ -42,7 +42,13 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          if ! git diff --quiet HEAD origin/main -- manuscript.tex figures scripts Makefile requirements.txt .github/workflows/manuscript-pdf.yml; then
+            echo 'Newer build inputs exist; skipping stale PDF.'
+            exit 0
+          fi
           git add on-cybernetic-minds.pdf
           git diff --cached --quiet && exit 0
           git commit -m "Update the latest manuscript PDF"
+          git rebase origin/main
           git push origin HEAD:main
