@@ -166,15 +166,7 @@ The first rank counts distinguishable directions in shared meaning and behavior 
 
 \section{3. Why Principle I works: diffuse learning and distributed functional amplification}
 
-\textbf{Principle: diffuse learning and productive redundancy.} Learning in a mind need not assign each fact or function to a unique location. The same grounded relationships can be learned by multiple overlapping neural populations, model components or individual minds, through different observations, representations and computational paths. We call this diffuse learning. Distributed functional organization describes the resulting pattern of overlapping knowledge and complementary specialization. Holographic recovery is its more specific property of recoverability from overlapping subsets. It does not require each part to contain an exact copy of the whole. Accessibility is the first component of our mathematical framework. Let \(E:W\to R_N\) be the joint representation of a grounded world or problem across components \(N\), and let \(p_A:R_N\to R_A\) restrict access to a subset \(A\). The accessible record is \(E_A=p_A\circ E\):
-\[
-\begin{array}{ccc}
-W&\xrightarrow{\ E\ }&R_N\\[3pt]
-\scriptstyle E_A\ \big\downarrow&&\big\downarrow\ \scriptstyle p_A\\[3pt]
-R_A&\xrightarrow{\ \mathrm{id}\ }&R_A
-\end{array}
-\]
-An independently grounded function belongs to the accessible repertoire of \(A\) if it can be realized from \(R_A\) and authorized task inputs at the required fidelity (F7). Different overlapping subsets may support the same function through different realizations. This is the connection between diffuse learning and productive redundancy. Naturality supplies the transfer condition when these functions move between representations; computational grading distinguishes their resource costs.
+\textbf{Principle: diffuse learning and productive redundancy.} Learning in a mind need not assign each fact or function to a unique location. The same grounded relationships can be learned by multiple overlapping neural populations, model components or individual minds, through different observations, representations and computational paths. We call this diffuse learning. Distributed functional organization describes the resulting pattern of overlapping knowledge and complementary specialization. Holographic recovery is its more specific property of recoverability from overlapping subsets. It does not require each part to contain an exact copy of the whole.
 
 \textbf{Why this matters for minds.} Redundancy can be productive rather than wasteful. Independently learned functions provide alternative paths to the same grounded result. When one path fails, others may preserve the capability; when paths disagree, their overlap provides an opportunity for verification and correction. Different encodings of the same relationships can offer different routes to a solution. Complementary expertise then makes possible inferences and actions that none of the participants could realize alone. The combination is particularly important: overlap supports resilience and mutual understanding, whereas specialization expands what the collective can do. Merely duplicating a mistaken belief increases neither grounded accuracy nor useful diversity.
 
@@ -184,9 +176,19 @@ For example, researchers with overlapping mathematical understanding can indepen
 
 \textbf{Implications for collective error correction.} A simple illustration is three independently fallible estimates of a shared binary fact, each wrong with probability \(p\). If their errors are independent conditional on the fact, majority decoding has error \(3p^2-2p^3\), below \(p\) for \(0<p<1/2\). If all three repeat the same erroneous source, majority decoding offers no such improvement. In realistic minds, errors are correlated and reliability varies. Effective correction requires grounded evidence, source provenance, calibrated confidence, and feedback that can update the erroneous functions. F2.C gives complementary sufficient conditions for attenuating compositional errors without destroying independently verified task functionality. Collective attention must preserve access to independently grounded alternatives, including dissent, rather than optimize agreement itself.
 
-\OriginalFigure{05}{Semantic invariance, overlapping recovery and complementary information}
+Accessibility formalizes the recovery and reuse of distributed knowledge. Let \(E:W\to R_N\) be the joint representation of a grounded world or problem across components \(N\), and let \(p_A:R_N\to R_A\) restrict access to a subset \(A\). The accessible record is \(E_A=p_A\circ E\):
+\[
+\begin{array}{ccc}
+W&\xrightarrow{\ E\ }&R_N\\[3pt]
+\scriptstyle E_A\ \big\downarrow&&\big\downarrow\ \scriptstyle p_A\\[3pt]
+R_A&\xrightarrow{\ \mathrm{id}\ }&R_A
+\end{array}
+\]
+An independently grounded function belongs to the accessible repertoire of \(A\) if it can be realized from \(R_A\) and authorized task inputs at the required fidelity (F7). Different overlapping subsets may support the same function through different realizations. This is the connection between diffuse learning and productive redundancy. Naturality supplies the transfer condition when these functions move between representations; computational grading distinguishes their resource costs.
 
 \textbf{Selective resilience.} H2 gives a simple constructive example. Let a shared target \(Z=(Z_1,Z_2)\) comprise two independent fair bits. Three agents retain \(Z_1\), \(Z_2\) and \(Z_1\oplus Z_2\), respectively, so any two can recover the common target. Give the agents additional private bits whose collective parity predicts an independent target \(Y\). No proper subset can predict \(Y\) better than chance in the noiseless parity construction. Removing one agent can preserve all shared semantics while destroying the additional collective capability. Classical erasure coding and threshold sharing, including Shamir's \href{https://doi.org/10.1145/359168.359176}{How to Share a Secret} (1979), are mathematical antecedents. Our example establishes compatibility, not the spontaneous emergence of this code in a learned system.
+
+\OriginalFigure{05}{Semantic invariance, overlapping recovery and complementary information}
 
 The target-specific loss of recoverable information after erasing \(B\) and retaining \(A\) is \(I(W;B\mid A)\) for target \(W\) under the optimal recovery formulation R4. Its value can differ sharply for the shared target \(Z\) and the complementary target \(Y\). Redundancy and synergy are therefore complementary properties of one architecture.
 
