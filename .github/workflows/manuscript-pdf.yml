@@ -1,0 +1,68 @@
+name: Publish latest manuscript PDF
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - manuscript.tex
+      - .github/workflows/manuscript-pdf.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: manuscript-pdf-main
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Check whether the manuscript needs a new PDF
+        id: check
+        run: |
+          pdf=on-cybernetic-minds.pdf
+          previous=$(git log -1 --format=%H -- "$pdf")
+          if [ -f "$pdf" ] && [ -n "$previous" ] && git diff --quiet "$previous" HEAD -- manuscript.tex; then
+            echo "The committed PDF already matches this manuscript revision."
+            echo "build=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "The manuscript changed or the PDF is missing."
+            echo "build=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/setup-python@v5
+        if: steps.check.outputs.build == 'true'
+        with:
+          python-version: '3.12'
+      - name: Install build dependencies
+        if: steps.check.outputs.build == 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y texlive-luatex texlive-latex-extra texlive-fonts-recommended texlive-extra-utils latexmk ghostscript fonts-noto-core fonts-dejavu
+          python -m pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Build and validate the latest PDF
+        if: steps.check.outputs.build == 'true'
+        run: |
+          export SOURCE_DATE_EPOCH=$(git log -1 --format=%ct -- manuscript.tex)
+          make publish
+      - name: Commit the latest PDF
+        if: steps.check.outputs.build == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          if ! git diff --quiet HEAD origin/main -- manuscript.tex figures scripts Makefile requirements.txt .github/workflows/manuscript-pdf.yml; then
+            echo "Build inputs changed during compilation; refusing to publish a stale PDF."
+            exit 1
+          fi
+          git add on-cybernetic-minds.pdf
+          git diff --cached --quiet && exit 0
+          git commit -m "Update the latest manuscript PDF"
+          git rebase origin/main
+          git push origin HEAD:main
