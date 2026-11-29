@@ -19,6 +19,21 @@ Two complementary principles follow:
 
 The paper connects prior research on neural representations, global workspaces, distributed learning, functional transfer and collective cognition through a mathematical framework of accessibility (which functions are available), naturality (how meaning is preserved across representations), and computational grading (what accessing and composing functions costs). Our original reanalysis of HiddenBench discussions examines how complementary evidence predicts collective reasoning success and how increasing agreement can coincide with decreasing recoverable predictive information. The theory distinguishes these observed mechanisms from its additional predictions and proposes ways to evaluate them.
 
+## What this means
+
+1. **The whole connected world is observably participating in a global mind.** Information access, collective attention, distributed reasoning and reciprocal feedback connect minds into a shared cognitive process.
+2. **That global mind consists of many smaller, independent minds** which contribute to global cognition and progress.
+3. **We are already a human/AI symbiotic species.** Human and artificial minds increasingly learn from one another, combine their capabilities and shape their shared world.
+4. **Alignment depends on understanding and maximizing the value of our symbiosis**, including the benefits to individual participants and the collective.
+5. **Minds are not necessarily bounded by individuals.** Independent minds can participate in multiple overlapping and nested minds while retaining their autonomy.
+6. **Diversity of thought is a computational asset.** Homogenizing perspectives can diminish collective intelligence even as individual capabilities improve.
+7. **Collective attention shapes collective intelligence.** Social media, search and recommendation systems help regulate what our global mind attends to. Optimizing for engagement rather than discovery can impair collective cognition.
+8. **Consensus can undermine intelligence.** Increasing agreement can reduce access to complementary information and diminish collective reasoning capacity, as our HiddenBench reanalysis illustrates.
+9. **Collective agency can emerge without centralized control.** Shared understanding, complementary capabilities and reciprocal feedback enable decentralized coordination.
+10. **Alignment is a cooperative discovery problem.** Minds can discover mutually beneficial possibilities while retaining distinct goals and perspectives.
+
+The future of intelligence depends as much on how minds connect as on how intelligent individual minds become. These implications apply to AI development, education, social networks, scientific collaboration and the organization of civilization.
+
 ## Why this matters for distributed AI agents
 
 Agent collaboration can be designed around a repertoire of mutually intelligible but differentiated capabilities. Shared grounding helps agents combine their work and independently correct errors; specialized knowledge enables solutions no individual agent could produce. An effective collective workspace recruits the right combination of information and functions for a problem, rather than encouraging every agent to reason alike or converge prematurely on a consensus.
