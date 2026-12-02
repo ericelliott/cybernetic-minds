@@ -12,7 +12,7 @@
 \setsansfont{Noto Sans}
 \setmonofont{DejaVu Sans Mono}
 \definecolor{paperblue}{HTML}{205D7C}
-\hypersetup{colorlinks=true,linkcolor=paperblue,urlcolor=paperblue,citecolor=paperblue,pdftitle={On Cybernetic Minds: A Theory of Distributed Intelligence and Cooperative Alignment},pdfauthor={Eric Elliott},pdfsubject={Research manuscript v0.52, 29 November 2026},pdfkeywords={distributed intelligence, cybernetic minds, collective attention, alignment}}
+\hypersetup{colorlinks=true,linkcolor=paperblue,urlcolor=paperblue,citecolor=paperblue,pdftitle={On Cybernetic Minds: A Theory of Distributed Intelligence and Cooperative Alignment},pdfauthor={Eric Elliott},pdfsubject={Research manuscript v0.53, 2 December 2026},pdfkeywords={distributed intelligence, cybernetic minds, collective attention, alignment}}
 \urlstyle{same}
 \setcounter{secnumdepth}{-1}
 \setlength{\parindent}{0pt}
@@ -82,7 +82,7 @@
 \newunicodechar{³}{\textsuperscript{3}}
 \title{On Cybernetic Minds: A Theory of Distributed Intelligence and Cooperative Alignment}
 \author{Eric Elliott}
-\date{29 November 2026}
+\date{2 December 2026}
 \begin{document}
 \maketitle
 
@@ -179,6 +179,8 @@ Tang et al. (2023), \href{https://www.nature.com/articles/s41593-023-01304-9}{se
 In artificial networks, Proca et al. (2024; preprint 2022), \href{https://doi.org/10.1371/journal.pcbi.1012178}{Synergistic information supports modality integration and flexible learning}, show increasing synergy with multi-task learning, selective dependence on synergistic neurons in integration tasks and greater redundancy after dropout. Urbina-Rodriguez et al. (2026 preprint), \href{https://arxiv.org/abs/2601.06851}{A Brain-like Synergistic Core in LLMs Drives Behaviour and Learning}, find learned redundant and synergistic regions in multiple LLM families and greater performance damage after ablating synergistic components. The two artificial-network studies share several authors. Together, these studies support a context-sensitive distributed architecture in which overlapping information and specialized interactions coexist. This is the organization that our theory extends across minds: shared functions provide resilience and interoperability, while differentiated functions become available for new compositions.
 
 \textbf{Overlapping knowledge supports independent recovery and correction.} Redundancy can be productive rather than wasteful. Independently learned functions provide alternative paths to the same grounded result. When one path fails, others may preserve the capability; when paths disagree, their overlap provides an opportunity for verification and correction. Different encodings of the same relationships can offer different routes to a solution. Complementary expertise then makes possible inferences and actions that none of the participants could realize alone. The combination is particularly important: overlap supports resilience and mutual understanding, whereas specialization expands what the collective can do. Merely duplicating a mistaken belief increases neither grounded accuracy nor useful diversity.
+
+\textbf{An operator-theoretic parallel.} Claude Anthropic's \href{https://hexagonmath.org/pdf/2612.00240v1}{A Counterexample to the Invariant Subspace Problem on \(\ell^2\)} (2026), Lemma 3.2 and Section 4, constructs coupled Hilbert-space blocks with both selective polynomial access and exact recovery of an embedded vector from either endpoint. This provides a complementary mathematical example of differentiation and integration, and a route to studying the dynamical realization of our accessible-function framework. Appendix \hyperlink{section-S8}{S8} develops the correspondence with F7, H1--H5 and nested dynamics.
 
 For example, researchers with overlapping mathematical understanding can independently check a derivation, recover an unavailable colleague's contribution from their own knowledge and shared artifacts, and combine their different experimental expertise to discover an explanation no one had independently. Their shared knowledge need not have been deliberately partitioned into an error-correcting code. It develops through learning, communication, criticism and reuse. The resulting network may retain a collective capability even as particular contributors or channels become unavailable. Such a network can also repair a missing local capability by learning it again from the remaining collective workspace. This is the functional meaning of diffuse learning across minds.
 
@@ -473,6 +475,8 @@ References: Fritz (2020)\allowbreak{}, \href{https://arxiv.org/abs/1908.07021}{A
 \hypertarget{result-H1}{}\textbf{H1. Semantic-invariant differentiation.} In finite channels with fixed decoders and fixed common C, differentiation gives D\textsubscript{A} p\textsubscript{A} ∂\textsubscript{θ} E\textsubscript{θ}=\allowbreak{}0 for every authorized A (matrix composition with column-stochastic convention)\allowbreak{}. Tangent vectors lie in the intersection of these kernels and the normalization-zero subspace. For positive E\textsubscript{θ}, define the feasible fiber of all joint channels satisfying the recovery equalities. Its local dimension equals the nullity of the stacked linear constraints, including normalization, relative to the ambient matrix space. At boundary points use feasible tangent cones; if decoders vary, include derivative terms by the product rule. For a single deterministic surjective decoder D:\allowbreak{}R→\allowbreak{}S, with n=\allowbreak{}\textbar{}R\textbar{}, m=\allowbreak{}\textbar{}S\textbar{} and fixed strictly positive C, the fiber has dimension \textbar{}W\textbar{}(n−\allowbreak{}m)\allowbreak{}, since each world's probability mass in each of m decoder fibers is fixed. Thus even exact semantic convergence leaves quantifiable degrees of freedom for differentiation. Not all such degrees encode meaningful perspectives; validate with task-grounded actions and fidelity tests. No assumption that all perspectives form a smooth manifold.
 
 \hypertarget{result-H2}{}\textbf{H2. A constructive example: robust common meaning and irreducibly collective information coexist.} Let Z=\allowbreak{}(Z1,\allowbreak{}Z2) and Y be independent uniform bits (Z has two bits)\allowbreak{}. Three local semantic shares are Z1, Z2, Z1⊕Z2: any two reconstruct Z exactly, each single share carries one bit. Append binary signals V1,\allowbreak{}V2,\allowbreak{}V3, sampled jointly conditional on Y according to P\textsubscript{θ}(v\textbar{}y)\allowbreak{}=\allowbreak{}2\textsuperscript{(-3)}[1+\allowbreak{}θ(−\allowbreak{}1)\allowbreak{}\textsuperscript{(y⊕v1⊕v2⊕v3)}], −\allowbreak{}1\textless{}θ\textless{}1. The full representation R\textsubscript{i} consists of its semantic share and V\textsubscript{i}. Summing over any missing V\textsubscript{i} cancels the parity term: all proper subsets of V are uniform and independent of Y. The full parity predicts Y with error (1−\allowbreak{}\textbar{}θ\textbar{})\allowbreak{}/2; I(Y;\allowbreak{}V1,\allowbreak{}V2,\allowbreak{}V3\textbar{}Z)\allowbreak{}=\allowbreak{}1−\allowbreak{}h₂((1−\allowbreak{}θ)\allowbreak{}/2)\allowbreak{}, while I(Y;\allowbreak{}V\textsubscript{A}\textbar{}Z)\allowbreak{}=\allowbreak{}0 for every proper subset A. Thus shared two-bit semantics survives losing any node, all local and pairwise marginals remain invariant as θ changes, and an additional bit of task information becomes jointly accessible in the limit \textbar{}θ\textbar{}→\allowbreak{}1. This classical erasure-code and parity construction establishes coexistence of selective recovery and collective inference. θ here controls joint dependence; use role-conditioned interventions to test perspective variation separately.
+
+A related operator-theoretic construction combines exact endpoint recovery with approximate selective operations and globally irreducible limiting dynamics; see \hyperlink{section-S8}{S8} for the comparison and prospective tests.
 
 \hypertarget{result-H3}{}\textbf{H3. Statistical geometry.} For a differentiable positive family of joint output distributions P\textsubscript{θ}(S,\allowbreak{}V)\allowbreak{}, if the semantic marginal P\textsubscript{θ}(S) is fixed, the Fisher information chain rule gives J\textsubscript{θ}(S,\allowbreak{}V)\allowbreak{}=\allowbreak{}J\textsubscript{θ}(S)\allowbreak{}+\allowbreak{}E\textsubscript{S}[J\textsubscript{θ}(V\textbar{}S)\allowbreak{}]=\allowbreak{}E\textsubscript{S}[J\textsubscript{θ}(V\textbar{}S)\allowbreak{}]. J is the Fisher information matrix about θ, not Shannon information about the world. Variation can be concentrated in conditional perspectives while the marginal meaning is invariant. Intrinsic Fisher geometry of behavior is distinct from arbitrary raw latent coordinates. Nielsen (2020)\allowbreak{}, \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC7650632/}{An elementary introduction to information geometry}, supplies the statistical setting for this invariant-marginal decomposition.
 
@@ -937,5 +941,60 @@ The completed theory, published empirical foundations, preprints and original an
 \end{enumerate}
 
 These questions test the theory's additional quantitative and organizational consequences. Their outcomes can refine its domain of applicability and its practical training prescriptions without requiring rediscovery of the underlying phenomena.
+
+\clearpage
+\hypertarget{section-S8}{}\section{S8. Operator-theoretic perspectives on distributed functional organization}
+
+Distinct minds learn functions through different experiences and implementations. Our framework studies how those functions can be preserved, accessed and composed across minds while new collective capabilities develop. An independent mathematical construction supplies another way to investigate this organization. Claude Anthropic, \href{https://hexagonmath.org/pdf/2612.00240v1}{A Counterexample to the Invariant Subspace Problem on \(\ell^2\)} (December 2026, preprint with a reported Lean 4 formalization; \href{https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces}{proof artifacts}), constructs a bounded complex Hilbert-space operator with no nonzero proper closed invariant subspace. The relevance here lies particularly in the proof's finite-stage Reach and Split properties and its exact recovery maps (Lemma 3.2 and Sections 4--5).
+
+\subsection{S8.1. Replicated spaces, selective operations and the limit}
+
+A Hilbert space is a complete inner-product space. In the construction, a finite-dimensional space \(K\) carries a nilpotent operator \(t\) with a cyclic vector. Let \(I_1(t)=\{A\in t^2\mathbb C[t]:\|A\|\leq1\}\). For a suitable perturbation tolerance \(\tau>0\), with \(\|t\|+\tau\leq1\), Lemma 3.2 constructs a larger block \(K^D\) (the orthogonal direct sum of \(D\geq3\) copies of \(K\)), a nilpotent cyclic operator \(S\), and \(\mu>0\). The operator satisfies \(\|S-t\otimes1\|\leq\tau\), where \(t\otimes1\) applies \(t\) separately in each copy. For \(v\in K^D\) define \(V^-v=\sqrt{2}v_0\) and \(V^+v=\sqrt{2}v_{D-1}\).
+
+\textbf{Reach.} If \(\|v\|,\|w\|\leq2\) and \(\|V^-v\|,\|V^+w\|\geq1/2\), there is \(A\in I_1(S)\) with \(\operatorname{Re}\langle Av,w\rangle\geq\mu\). This gives a uniform positive pairing for the stipulated class of endpoint-supported inputs and probes. It is a statement about selectable polynomial operations, not a claim of exact arbitrary state transfer.
+
+\textbf{Split.} For \(A_-,A_+\in I_1(t)\), some \(G\in I_1(S)\) satisfies
+\[
+\|G-(A_-\oplus0\oplus\cdots\oplus0\oplus A_+)\|
+\leq24L(t)\tau ,
+\]
+where \(L(t)\) is the finite coefficient-control constant defined in Section 2 of the source. Thus an operation in the larger system can approximate independently chosen admissible endpoint operations, with negligible action on intermediate slots when the bound is small.
+
+The proof iterates the construction with summably small perturbations and split errors controlled relative to earlier reach margins. Replicated extensions converge in operator norm to \(T\) on \(\ell^2\); the proof then rules out every nonzero proper closed invariant subspace. Equivalently, the closed linear span of \(\{T^kx:k\geq0\}\) is the entire space for each \(x\ne0\). This is a global statement about the constructed infinite-dimensional limit, rather than a claim that every small coupling yields irreducibility. The reported Lean formalization uses a strong-limit construction instead of the replicated norm extensions.
+
+\subsection{S8.2. Exact recovery and compositional semantics}
+
+At each expansion the earlier space is embedded by \(J:K\to K^D\), where \([b]_j\) denotes the vector supported in slot \(j\):
+\[
+Jb=\frac{[b]_0+[b]_{D-1}}{\sqrt{2}},
+\qquad V^-J=V^+J=\operatorname{id}_K .
+\]
+The embedding is isometric, and either endpoint independently recovers the embedded input. Moreover, for every bounded linear map \(B:K\to K\), replication gives
+\[
+(B\otimes1)J=JB,\qquad V^\pm(B\otimes1)=BV^\pm .
+\]
+The equalities follow by evaluating the endpoint coordinates. They exhibit an explicit structure-preserving interface: computation in the original space commutes with embedding and recovery in the replicated space. The first equality also yields
+\[
+\|SJ-Jt\|\leq\tau
+\]
+because \((t\otimes1)J=Jt\) and \(\|J\|=1\). This is a finite-stage approximation in operator norm. It is not a total-variation closure estimate of the kind used in R5/R8.
+
+In categorical terms, the two recovery maps are left inverses of the same embedding. On the embedded copy of \(K\) they are inverse isomorphisms, whereas on the full expanded space they are not invertible. The commuting identities above instantiate the structure-preserving pattern in D3/H5 for the indicated linear maps. Our semantic framework uses grounded typed functions and can admit noninvertible translations, stochastic kernels and distinct latent geometries; it does not require the complete representational spaces to be isomorphic. The correspondence is at the level of explicitly preserved operations.
+
+\OriginalFigure{20}{Recovery, selective access and collective capability}
+
+\textbf{Comparison with H2 and F7.} H2 uses a different realization of the same broad organizational pattern: any two of three semantic shares recover the two-bit target \(Z\), while a separate parity-dependent prediction of \(Y\) requires the joint signal from all three to exceed chance. In both constructions, recovery has a specified target and interface. In H2 these are classical decoding and prediction functions, and F7 and H5 give the operational conditions under which recovered and transferred functions count as accessible, grounded capabilities in learned systems. H2 demonstrates both information recovery and a new joint predictive function; it does not itself specify a learning algorithm. Split addresses approximate realization of selected local operators by global polynomials; Reach addresses cross-block pairing. H2's informational synergy and the limit operator's dynamical irreducibility are distinct mathematical properties. Their relationship is a research question.
+
+\subsection{S8.3. Implications and tests}
+
+The immediate opportunity is to study finite, resource-bounded realizations of selective access and collective computation. The operator norm perturbation and approximation bounds provide mathematical design quantities; the access structures and computational grades of F7 and H6--H7 specify what must be measured for use in distributed cognitive systems. The nested stochastic closure of R5/R8 supplies a complementary account of autonomous coarse dynamics. The following questions connect these mechanisms to the observed organization of interacting human and artificial minds.
+
+\begin{enumerate}
+\item \textbf{Accessibility and coupling.} For independently learned functions with grounded test inputs, vary inter-system coupling and measure both local recovery error and joint task-specific gain. Compare matched uncoupled, broadcast and coupled baselines, controlling compute, shared data and communication. Test whether distinct access profiles coexist with useful cross-system computation.
+\item \textbf{Cost of selective operations.} In finite operator models, constrain polynomial degree, coefficients and implementation resources. Measure the tradeoff between Reach margins, Split error, perturbation size and realized cost. Compare the resulting cost-fidelity frontier against direct local and centralized implementations. Small operator error alone does not bound computation or communication cost.
+\item \textbf{Dynamical transfer and abstraction.} Identify grounded decoders and transitions for finite learned systems. Measure approximate commutation under coupling interventions, including the persistence of local capabilities and the predictability of collective states. Evaluate the R5/R8 bounds in their own stochastic setting and test whether a specified linear realization gives additional predictive bounds.
+\end{enumerate}
+
+A useful operator-theoretic extension would derive quantitative conditions connecting these finite-stage properties to accessible learned functions, their composition costs and causal integration benefits. The current comparison supplies concrete mathematical mechanisms and test variables; it does not require infinite-dimensional irreducibility in practical cognitive systems.
 
 \end{document}
