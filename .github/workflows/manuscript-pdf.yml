@@ -5,6 +5,11 @@ on:
     branches: [main]
     paths:
       - manuscript.tex
+      - references.tex
+      - figures/**
+      - scripts/**
+      - Makefile
+      - requirements.txt
       - .github/workflows/manuscript-pdf.yml
 
 permissions:
@@ -28,7 +33,7 @@ jobs:
         run: |
           pdf=on-cybernetic-minds.pdf
           previous=$(git log -1 --format=%H -- "$pdf")
-          if [ -f "$pdf" ] && [ -n "$previous" ] && git diff --quiet "$previous" HEAD -- manuscript.tex; then
+          if [ -f "$pdf" ] && [ -n "$previous" ] && git diff --quiet "$previous" HEAD -- manuscript.tex references.tex figures scripts Makefile requirements.txt .github/workflows/manuscript-pdf.yml; then
             echo "The committed PDF already matches this manuscript revision."
             echo "build=false" >> "$GITHUB_OUTPUT"
           else
@@ -43,7 +48,7 @@ jobs:
         if: steps.check.outputs.build == 'true'
         run: |
           sudo apt-get update
-          sudo apt-get install -y texlive-luatex texlive-latex-extra texlive-fonts-recommended texlive-extra-utils latexmk ghostscript fonts-noto-core fonts-dejavu
+          sudo apt-get install -y texlive-xetex texlive-latex-extra texlive-fonts-recommended texlive-extra-utils latexmk ghostscript fonts-noto-core fonts-dejavu
           python -m pip install -r requirements.txt
           python -m playwright install --with-deps chromium
       - name: Build and validate the latest PDF
@@ -57,7 +62,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin main
-          if ! git diff --quiet HEAD origin/main -- manuscript.tex figures scripts Makefile requirements.txt .github/workflows/manuscript-pdf.yml; then
+          if ! git diff --quiet HEAD origin/main -- manuscript.tex references.tex figures scripts Makefile requirements.txt .github/workflows/manuscript-pdf.yml; then
             echo "Build inputs changed during compilation; refusing to publish a stale PDF."
             exit 1
           fi
