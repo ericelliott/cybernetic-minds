@@ -1,0 +1,644 @@
+[
+  {
+    "id": "source001",
+    "url": "https://transformer-circuits.pub/2026/workspace/index.html",
+    "description": "Gurnee et al. (2026). Verbalizable Representations Form a Global Workspace in Language Models.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source002",
+    "url": "https://mitpress.mit.edu/9780262581462/cognition-in-the-wild/",
+    "description": "Hutchins, E. (1995). Cognition in the Wild. MIT Press.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source003",
+    "url": "https://doi.org/10.1017/S0140525X00038188",
+    "description": "Block, N. (1995). On a confusion about a function of consciousness. Behavioral and Brain Sciences 18(2), 227--247.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source004",
+    "url": "https://proceedings.mlr.press/v235/huh24a.html",
+    "description": "Huh, M. et al. (2024). The Platonic Representation Hypothesis. ICML.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source005",
+    "url": "https://proceedings.mlr.press/v306/groger26a.html",
+    "description": "Gröger, F., Wen, S., and Brbić, M. (2026). Revisiting the Platonic Representation Hypothesis: An Aristotelian View. ICML.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source006",
+    "url": "https://arxiv.org/abs/2611.33304",
+    "description": "Murphy and Brostow (2026). The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation. Preprint.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source007",
+    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "description": "Plato's Key",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source008",
+    "url": "https://www.anthropic.com/research/persona-vectors",
+    "description": "Persona Vectors, Anthropic 2025",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source009",
+    "url": "https://doi.org/10.1073/pnas.1802407115",
+    "description": "Bernstein, E., Shore, J., and Lazer, D. (2018). How intermittent breaks in interaction improve collective intelligence. PNAS.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source010",
+    "url": "https://arxiv.org/abs/2605.23315",
+    "description": "Convergence Without Understanding",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source011",
+    "url": "https://www.nature.com/articles/s41593-023-01304-9",
+    "description": "Tang, J., LeBel, A., Jain, S., and Huth, A. (2023). Semantic reconstruction of continuous language from non-invasive brain recordings. Nature Neuroscience.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source012",
+    "url": "https://www.nature.com/articles/s41593-022-01070-0",
+    "description": "Luppi, A. I. et al. (2022). A synergistic core for human brain evolution and cognition. Nature Neuroscience.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source013",
+    "url": "https://elifesciences.org/articles/88173",
+    "description": "Luppi, A. I. et al. (2024). A synergistic workspace for human consciousness revealed by Integrated Information Decomposition. eLife.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source014",
+    "url": "https://doi.org/10.1371/journal.pcbi.1012178",
+    "description": "Synergistic information supports modality integration and flexible learning",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source015",
+    "url": "https://arxiv.org/abs/2601.06851",
+    "description": "A Brain-like Synergistic Core in LLMs Drives Behaviour and Learning",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source016",
+    "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
+    "description": "A Counterexample to the Invariant Subspace Problem on \\(\\ell^2\\)",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source017",
+    "url": "https://papers.nips.cc/paper_files/paper/1992/hash/c361bc7b2c033a83d663b8d9fb4be56e-Abstract.html",
+    "description": "Nets with Unreliable Hidden Nodes Learn Error-Correcting Codes",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source018",
+    "url": "https://doi.org/10.1371/journal.pcbi.1005148",
+    "description": "Prentice, J. S. et al. (2016). Error-Robust Modes of the Retinal Population Code. PLOS Computational Biology.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source019",
+    "url": "https://doi.org/10.1111/tops.12359",
+    "description": "Research on transactive memory",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source020",
+    "url": "https://doi.org/10.1038/s41467-019-09311-w",
+    "description": "Lorenz-Spreen, P. et al. (2019). Accelerating dynamics of collective attention. Nature Communications.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source021",
+    "url": "https://proceedings.mlr.press/v235/valancius24a.html",
+    "description": "Acquisition Conditioned Oracle for Nongreedy Active Feature Acquisition",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source022",
+    "url": "https://arxiv.org/abs/2609.32301",
+    "description": "When Does Synergy Help Active Feature Acquisition? A PID-Based Study",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source023",
+    "url": "https://doi.org/10.1177/1088868311417243",
+    "description": "hidden-profile meta-analysis",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source024",
+    "url": "https://doi.org/10.1073/pnas.1008636108",
+    "description": "How social influence can undermine the wisdom of crowd effect",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source025",
+    "url": "https://doi.org/10.1038/s41562-024-02024-1",
+    "description": "Vaccaro, M., Almaatouq, A., and Malone, T. W. (2024). When combinations of humans and AI are useful: A systematic review and meta-analysis. Nature Human Behaviour.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source026",
+    "url": "https://arxiv.org/abs/2608.20564",
+    "description": "Consilience: Conformally Calibrated Communication Control for Hidden-Profile Multi-Agent Reasoning",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source027",
+    "url": "https://arxiv.org/abs/2610.37624",
+    "description": "Imel et al. (2026)",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source028",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20660768/",
+    "description": "Stephens, G. J. et al. (2010). Speaker-listener neural coupling underlies successful communication. PNAS.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source029",
+    "url": "https://doi.org/10.1016/j.neuron.2024.06.025",
+    "description": "A shared model-based linguistic space for transmitting our thoughts from brain to brain in natural conversations",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source030",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41412131/",
+    "description": "study of real-time dyadic conversations",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source031",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20929725/",
+    "description": "Woolley, A. W. et al. (2010). Evidence for a collective intelligence factor in the performance of human groups. Science.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source032",
+    "url": "https://doi.org/10.1126/sciadv.adu9368",
+    "description": "Ashery, A. F., Aiello, L. M., and Baronchelli, A. (2025). Emergent social conventions and collective bias in LLM populations. Science Advances.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source033",
+    "url": "https://arxiv.org/abs/2510.05174",
+    "description": "Riedl, C. (2026). Emergent Coordination in Multi-Agent Language Models. ICLR.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source034",
+    "url": "https://doi.org/10.1371/journal.pcbi.1011465",
+    "description": "Albantakis, L. et al. (2023). Integrated information theory (IIT) 4.0: Formulating the properties of phenomenal existence in physical terms. PLOS Computational Biology.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source035",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6467884/",
+    "description": "BrainNet: A Multi-Person Brain-to-Brain Interface for Direct Collaboration Between Brains",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source036",
+    "url": "https://aisel.aisnet.org/misq/vol45/iss3/20/",
+    "description": "Will Humans-in-the-Loop Become Borgs?",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source037",
+    "url": "https://doi.org/10.1287/isre.2021.1079",
+    "description": "study of productive delegation",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source038",
+    "url": "https://arxiv.org/abs/1803.05316",
+    "description": "Fong, B., and Spivak, D. I. (2018). Seven Sketches in Compositionality.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source039",
+    "url": "https://arxiv.org/abs/1003.4394",
+    "description": "Coecke, B., Sadrzadeh, M., and Clark, S. (2010). Mathematical foundations for a compositional distributional model of meaning.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source040",
+    "url": "https://www.sciencedirect.com/science/article/pii/S156625351630207X",
+    "description": "Sheaves are the canonical data structure for sensor integration",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source041",
+    "url": "https://medium.com/effortless-programming/the-missing-introduction-to-calculus-for-ai-3d5e8df6efa3",
+    "description": "The Missing Introduction to Calculus for AI",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source042",
+    "url": "https://arxiv.org/html/2611.33304v1",
+    "description": "Murphy and Brostow (2026). The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation. Preprint.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source043",
+    "url": "https://arxiv.org/abs/2010.07416",
+    "description": "Fritz, T., Gonda, T., Perrone, P., and Rischel, E. F. (2023). Representable Markov categories and comparison of statistical experiments in categorical probability.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source044",
+    "url": "https://arxiv.org/abs/1401.3146",
+    "description": "Bertschinger, N., and Rauh, J. (2014). The Blackwell relation defines no lattice.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source045",
+    "url": "https://arxiv.org/abs/1908.07021",
+    "description": "Fritz, T. (2020). A synthetic approach to Markov kernels, conditional independence and theorems on sufficient statistics.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source046",
+    "url": "https://ieeexplore.ieee.org/abstract/document/10302372",
+    "description": "Perrone, P. (2024). Markov categories and entropy.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source047",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7650632/",
+    "description": "Nielsen, F. (2020). An elementary introduction to information geometry.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source048",
+    "url": "https://doi.org/10.1145/359168.359176",
+    "description": "Shamir, A. (1979). How to Share a Secret. Communications of the ACM.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source049",
+    "url": "https://arxiv.org/abs/1004.2515",
+    "description": "Williams, P. L., and Beer, R. D. (2010). Nonnegative decomposition of multivariate information.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source050",
+    "url": "https://arxiv.org/abs/2610.07360",
+    "description": "Redundancy and synergy in multivariate Gaussians via the Blackwell order",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source051",
+    "url": "https://doi.org/10.1016/j.patter.2026.101619",
+    "description": "Sampling bias corrections for discrete and Gaussian partial information decompositions",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source052",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23946194/",
+    "description": "A theoretically based index of consciousness independent of sensory processing and behavior",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source053",
+    "url": "https://doi.org/10.3390/e24030403",
+    "description": "Kolchinsky, A. (2022). A Novel Approach to the Partial Information Decomposition. Entropy.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source054",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12501198/",
+    "description": "Mediano et al. (2025). Toward a unified taxonomy of information dynamics via Integrated Information Decomposition.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source055",
+    "url": "https://github.com/Imperial-MIND-lab/integrated-info-decomp",
+    "description": "analysis code",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source056",
+    "url": "https://doi.org/10.3390/e26070546",
+    "description": "Kolchinsky, A. (2024). Partial Information Decomposition: Redundancy as Information Bottleneck. Entropy 26(7), 546.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source057",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33347467/",
+    "description": "Reconciling emergences",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source058",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9125226/",
+    "description": "Greater than the parts",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source059",
+    "url": "https://arxiv.org/abs/2402.09090",
+    "description": "Software in the natural world: A computational approach to hierarchical emergence",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source060",
+    "url": "https://doi.org/10.1126/sciadv.aeh0773",
+    "description": "Symmetry as a common origin of hierarchical emergence and abstraction",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source061",
+    "url": "https://doi.org/10.1073/pnas.1314922110",
+    "description": "Hoel, E. P., Albantakis, L., and Tononi, G. (2013). Quantifying causal emergence shows that macro can beat micro. PNAS.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source062",
+    "url": "https://arxiv.org/abs/cs/0312044",
+    "description": "Cilibrasi, R., and Vitányi, P. (2005). Clustering by Compression.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source063",
+    "url": "https://archive.intlpress.com/site/pub/files/_fulltext/journals/cis/2005/0005/0004/CIS-2005-0005-0004-a001.pdf",
+    "description": "Common Pitfalls Using the Normalized Compression Distance",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source064",
+    "url": "https://arxiv.org/abs/2309.10668",
+    "description": "Delétang, G. et al. (2024). Language Modeling Is Compression.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source065",
+    "url": "https://proceedings.mlr.press/v97/kornblith19a.html",
+    "description": "Kornblith et al. (2019). Similarity of neural network representations revisited. ICML.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source066",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/956e5427549a82a7472e02adc88360e9-Abstract-Conference.html",
+    "description": "Multi-View Causal Representation Learning",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source067",
+    "url": "https://www.nature.com/articles/nrn.2016.150",
+    "description": "Controlled semantic cognition",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source068",
+    "url": "https://www.anthropic.com/research/assistant-axis",
+    "description": "Assistant Axis, 2026",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source069",
+    "url": "https://alignment.anthropic.com/2026/psm/",
+    "description": "Persona Selection Model, 2026",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source070",
+    "url": "https://doi.org/10.1007/s11065-020-09439-3",
+    "description": "Split-brain review, de Haan et al. 2020",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source071",
+    "url": "https://proceedings.mlr.press/v306/li26ej.html",
+    "description": "Li, Y., Naito, A., and Shirado, H. (2026). Systematic Failures in Collective Reasoning under Distributed Information in Multi-Agent LLMs. ICML.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source072",
+    "url": "https://doi.org/10.1006/game.1996.0044",
+    "description": "Monderer, D., and Shapley, L. S. (1996). Potential Games. Games and Economic Behavior.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source073",
+    "url": "https://arxiv.org/abs/2006.01631",
+    "description": "St Clere Smithe, T. (2020). Bayesian Updates Compose Optically.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source074",
+    "url": "https://arxiv.org/abs/1207.1394",
+    "description": "Krause, A., and Guestrin, C. (2005). Near-optimal Nonmyopic Value of Information in Graphical Models. UAI.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source075",
+    "url": "https://doi.org/10.1609/icwsm.v7i1.14392",
+    "description": "Mathematical models of fads and internet memes",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source076",
+    "url": "https://doi.org/10.1016/j.neuron.2020.01.026",
+    "description": "Mashour, G. A. et al. (2020). Conscious processing and the global neuronal workspace hypothesis. Neuron.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source077",
+    "url": "https://doi.org/10.1038/s41586-025-08888-1",
+    "description": "Cogitate Consortium (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. Nature.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source078",
+    "url": "https://doi.org/10.1016/j.tics.2025.10.011",
+    "description": "Butlin, P. et al. (2026). Identifying indicators of consciousness in AI systems. Trends in Cognitive Sciences 30(6), 488--501.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source079",
+    "url": "https://www.lesswrong.com/posts/GeKveaNdruATcj2Fj/even-gpt-2-passes-most-functional-global-workspace-tests",
+    "description": "GPT-2 replication",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source080",
+    "url": "https://www.routledge.com/Brain-and-Perception-Holonomy-and-Structure-in-Figural-Processing/Pribram/p/book/9780203728390",
+    "description": "Brain and Perception: Holonomy and Structure in Figural Processing",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source081",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5113862/",
+    "description": "Error-Robust Modes of the Retinal Population Code",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source082",
+    "url": "https://www.nature.com/articles/s41467-022-29384-4",
+    "description": "Roy, D. S. et al. (2022). Brain-wide mapping reveals that engrams for a single memory are distributed across multiple brain regions. Nature Communications.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source083",
+    "url": "https://www.nature.com/articles/nature17637",
+    "description": "Huth, A. G. et al. (2016). Natural speech reveals the semantic maps that tile human cerebral cortex. Nature.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source084",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7614771/",
+    "description": "A synergistic core for human brain evolution and cognition",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source085",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11257694/",
+    "description": "A synergistic workspace for human consciousness revealed by Integrated Information Decomposition",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source086",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38199949/",
+    "description": "Information decomposition and the informational architecture of the brain",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source087",
+    "url": "https://doi.org/10.64898/2026.09.02.745341",
+    "description": "What is it like to be a blob?",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source088",
+    "url": "https://doi.org/10.1111/1475-6773.12996",
+    "description": "Research on expertise redundancy in interdisciplinary care teams",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source089",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30576618/",
+    "description": "Functional Diversity in the Retina Improves the Population Code",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source090",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18263348/",
+    "description": "Plate, T. A. (1995). Holographic reduced representations. IEEE Transactions on Neural Networks.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source091",
+    "url": "https://proceedings.neurips.cc/paper/2021/hash/d71dd235287466052f1630f31bde7932-Abstract.html",
+    "description": "Ganesan, A. et al. (2021). Learning with Holographic Reduced Representations. NeurIPS.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source092",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11655797/",
+    "description": "Modelling neural probabilistic computation using vector symbolic architectures",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source093",
+    "url": "https://cse.unl.edu/~choueiry/Documents/jacm83a.pdf",
+    "description": "Beeri, C., Fagin, R., Maier, D., and Yannakakis, M. (1983). On the desirability of acyclic database schemes. JACM.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source094",
+    "url": "https://arxiv.org/abs/1102.0264",
+    "description": "Abramsky, S., and Brandenburger, A. (2011). The sheaf-theoretic structure of non-locality and contextuality.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source095",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6754714/",
+    "description": "Non-locality, contextuality and valuation algebras: a general theory of disagreement",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source096",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/6b40b312ce4933f4f2d1ac0b0b6b07f7-Abstract-Conference.html",
+    "description": "Discovering modular solutions that generalize compositionally",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source097",
+    "url": "https://proceedings.mlr.press/v328/zhao26b.html",
+    "description": "Sparse Mixture-of-Experts for Compositional Generalization: Empirical Evidence and Theoretical Foundations of Optimal Sparsity",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source098",
+    "url": "https://papers.neurips.cc/paper_files/paper/2016/hash/c3395dd46c34fa7fd8d729d8cf88b7a8-Abstract.html",
+    "description": "Hadfield-Menell, D. et al. (2016). Cooperative inverse reinforcement learning. NeurIPS.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source099",
+    "url": "https://proceedings.mlr.press/v235/sorensen24a.html",
+    "description": "Sorensen, T. et al. (2024). A roadmap to pluralistic alignment. ICML.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source100",
+    "url": "https://arxiv.org/html/2505.11556v4",
+    "description": "May 2026 revision, Tables 6–7",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source101",
+    "url": "https://huggingface.co/datasets/YuxuanLi1225/HiddenBench-results",
+    "description": "Li, Y., Naito, A., and Shirado, H. (2026). HiddenBench experimental results. Dataset.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source102",
+    "url": "https://github.com/Yassellee/HiddenBench_ICML/blob/main/data/benchmark.json",
+    "description": "Li, Y., Naito, A., and Shirado, H. (2026). HiddenBench task definitions and answer key. Research repository.",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source103",
+    "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+    "description": "proof artifacts",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source104",
+    "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/DEVIATIONS.md",
+    "description": "formalization differences",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source105",
+    "url": "https://openneuro.org/datasets/ds003020",
+    "description": "Online resource",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source106",
+    "url": "https://openneuro.org/datasets/ds004510",
+    "description": "Online resource",
+    "metadata_status": "requires publisher verification"
+  },
+  {
+    "id": "source107",
+    "url": "https://github.com/HuthLab/semantic-decoding",
+    "description": "Online resource",
+    "metadata_status": "requires publisher verification"
+  }
+]

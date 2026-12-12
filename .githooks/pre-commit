@@ -5,7 +5,7 @@ root=$(git rev-parse --show-toplevel)
 cd "$root"
 pdf=on-cybernetic-minds.pdf
 
-if git diff --cached --quiet -- manuscript.tex figures scripts Makefile requirements.txt .githooks "$pdf" &&
+if git diff --cached --quiet -- manuscript.tex references.tex figures scripts Makefile requirements.txt .githooks "$pdf" &&
    git cat-file -e ":$pdf" 2>/dev/null; then
     exit 0
 fi
